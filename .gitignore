@@ -8,8 +8,6 @@ client/dist/
 dist/
 
 # Environment variables
-.env
-.env.*
 client/.env
 server/.env
 !*.example
@@ -25,5 +23,13 @@ pnpm-debug.log*
 # OS and Editor files
 .DS_Store
 .idea
-.vscode
 Thumbs.db
+
+# Environment variables & secrets (added by GitHub Guardian)
+*.env
+!.env.example
+!.env.sample
+.envrc
+.venv/
+venv/
+config.bat
